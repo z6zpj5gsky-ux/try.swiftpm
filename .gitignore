@@ -1,0 +1,21 @@
+# Xcode
+build/
+DerivedData/
+*.ipa
+*.xcuserstate
+*.xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcodeproj/project.xcworkspace
+*.xcodeproj/xcuserdata
+
+# Swift Package Manager
+/.build
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/
